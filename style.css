@@ -1,0 +1,134 @@
+/* 기본 리셋 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    background: #2c1810; /* 어두운 나무 배경 */
+    color: #3d2817;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+/* 양피지 컨테이너 */
+.parchment-container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: #f4e8d0; /* 양피지 색상 */
+    background-image: 
+        linear-gradient(rgba(255,255,255,0.1) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.1) 1px, transparent 1px);
+    background-size: 50px 50px;
+    border: 3px solid #8b6914;
+    border-radius: 10px;
+    box-shadow: 
+        0 0 20px rgba(0,0,0,0.5),
+        inset 0 0 60px rgba(139,105,20,0.1);
+    padding: 40px;
+    position: relative;
+}
+
+/* 찢어진 가장자리 효과 */
+.parchment-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border-radius: 10px;
+    background: repeating-linear-gradient(
+        45deg,
+        transparent,
+        transparent 10px,
+        rgba(139,105,20,0.05) 10px,
+        rgba(139,105,20,0.05) 20px
+    );
+    pointer-events: none;
+}
+
+/* 헤더 */
+.voyage-header {
+    text-align: center;
+    border-bottom: 3px double #8b6914;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+
+.voyage-header h1 {
+    font-size: 3em;
+    color: #5d3a1a;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+    letter-spacing: 3px;
+}
+
+.subtitle {
+    font-style: italic;
+    color: #8b6914;
+    margin-top: 10px;
+}
+
+/* 게시물 리스트 */
+.post-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.post-item {
+    background: rgba(255,255,255,0.3);
+    border: 2px solid #a0826d;
+    border-radius: 5px;
+    padding: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.post-item:hover {
+    background: rgba(255,255,255,0.5);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.post-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 0.9em;
+    color: #8b6914;
+}
+
+.post-title {
+    font-size: 1.5em;
+    color: #3d2817;
+    margin-bottom: 10px;
+}
+
+.post-preview {
+    color: #5d4e37;
+    line-height: 1.6;
+}
+
+/* 글쓰기 버튼 */
+.write-btn {
+    display: block;
+    width: 100%;
+    margin-top: 30px;
+    padding: 15px;
+    background: #8b6914;
+    color: #f4e8d0;
+    border: 3px solid #5d3a1a;
+    border-radius: 5px;
+    font-size: 1.2em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.write-btn:hover {
+    background: #a0826d;
+    transform: scale(1.02);
+}

@@ -1,0 +1,1 @@
+This project is for generating a log template for Arcalive channel, solely using html to rightfully apply to the interface. The design is inspired by a project called "Log Diary" on ChatChan, only adding old scripture element for design purposes. 
